@@ -31,9 +31,6 @@ Receiver specifications:
 
 Using the formulas above, calculate the receiver sensitivity.
 
-<img width="1256" height="1600" alt="image" src="https://github.com/user-attachments/assets/82e60d9b-5904-4ba4-9c24-ad5d838cc46c" />
-
-
 ---
 
 ## Layout
@@ -55,6 +52,9 @@ Power meters are placed:
 
 ---
 
+## Calculation
+<img width="1600" height="1360" alt="WhatsApp Image 2026-09-07 at 12 09 42 PM" src="https://github.com/user-attachments/assets/bff4719d-7db8-4a60-b9e6-85405610325b" />
+
 ## Simulation
 Steps:
 1. Adjust output power to **0 dBm**.  
@@ -62,9 +62,7 @@ Steps:
 3. Run the simulation.  
 4. Adjust attenuator until **Q factor = 6.00 ± 0.05**.  
 
-<img width="1600" height="785" alt="image" src="https://github.com/user-attachments/assets/59570a5c-928c-49f5-ab71-674ee384962c" />
-
-<img width="1600" height="780" alt="image" src="https://github.com/user-attachments/assets/9f8b485b-33a6-42b5-82f7-835246d8d893" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/e4f66afb-596e-44e4-945e-c080d0d086da" />
 
 ---
 
